@@ -1,6 +1,7 @@
 {
  "_nota": "Resultados cargados a mano que promiedos no trae. Mismo formato que resultados.json.",
  "copas": [
-  {"copa": "ca", "fase": "Semifinales", "h": "boc", "a": "ban", "w": "boc"}
+  {"copa": "ca", "fase": "Semifinales", "h": "boc", "a": "ban", "w": "boc"},
+  {"copa": "lib", "fase": "Final", "h": "pal", "a": "est", "w": "pal"}
  ]
 }

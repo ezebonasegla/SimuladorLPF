@@ -515,6 +515,13 @@
   },
   {
    "copa": "lib",
+   "fase": "Final",
+   "h": "pal",
+   "a": "est",
+   "w": "pal"
+  },
+  {
+   "copa": "lib",
    "fase": "Semifinales",
    "h": "fla",
    "a": "est",
