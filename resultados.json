@@ -448,6 +448,19 @@
    "fase": "Octavos de Final"
   },
   {
+   "h": "vel",
+   "a": "ind",
+   "g": [
+    1,
+    1
+   ],
+   "fase": "Cuartos de Final",
+   "p": [
+    1,
+    3
+   ]
+  },
+  {
    "h": "arg",
    "a": "ind",
    "g": [
@@ -617,5 +630,5 @@
   }
  ],
  "sin_mapear": [],
- "actualizado": "2026-11-26T11:51+00:00"
+ "actualizado": "2026-11-29T01:45+00:00"
 }
