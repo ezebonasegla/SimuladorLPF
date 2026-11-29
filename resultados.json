@@ -495,6 +495,15 @@
     2
    ],
    "fase": "Octavos de Final"
+  },
+  {
+   "h": "ins",
+   "a": "riv",
+   "g": [
+    0,
+    1
+   ],
+   "fase": "Cuartos de Final"
   }
  ],
  "copas": [
@@ -630,5 +639,5 @@
   }
  ],
  "sin_mapear": [],
- "actualizado": "2026-11-29T01:45+00:00"
+ "actualizado": "2026-11-29T02:57+00:00"
 }
