@@ -452,6 +452,15 @@
    "fase": "Octavos de Final"
   },
   {
+   "h": "boc",
+   "a": "glp",
+   "g": [
+    1,
+    0
+   ],
+   "fase": "Cuartos de Final"
+  },
+  {
    "h": "ins",
    "a": "hur",
    "g": [
@@ -658,5 +667,5 @@
   }
  ],
  "sin_mapear": [],
- "actualizado": "2026-11-29T22:54+00:00"
+ "actualizado": "2026-11-30T02:03+00:00"
 }
