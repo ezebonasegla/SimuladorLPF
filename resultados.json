@@ -609,7 +609,7 @@
    "fase": "Semifinales",
    "h": "cen",
    "a": "boc",
-   "t": "06-12-2026 14:00"
+   "t": "06-12-2026 22:00"
   },
   {
    "fase": "Octavos de Final",
@@ -645,7 +645,7 @@
    "fase": "Semifinales",
    "h": "riv",
    "a": "ind",
-   "t": "06-12-2026 14:00"
+   "t": "06-12-2026 19:00"
   },
   {
    "fase": "Octavos de Final",
@@ -673,5 +673,5 @@
   }
  ],
  "sin_mapear": [],
- "actualizado": "2026-12-01T08:57+00:00"
+ "actualizado": "2026-12-01T16:54+00:00"
 }
