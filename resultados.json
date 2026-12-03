@@ -580,6 +580,13 @@
   },
   {
    "copa": "ca",
+   "fase": "Final",
+   "h": "boc",
+   "a": "pla",
+   "w": "boc"
+  },
+  {
+   "copa": "ca",
    "fase": "Semifinales",
    "h": "atu",
    "a": "pla",
@@ -673,5 +680,5 @@
   }
  ],
  "sin_mapear": [],
- "actualizado": "2026-12-01T16:54+00:00"
+ "actualizado": "2026-12-03T01:00+00:00"
 }
